@@ -13,7 +13,21 @@
 </div>
 
 ---
+---
 
+## 🎬 Demo
+
+<div align="center">
+  
+  <a href="https://youtu.be/81dM1uTYVDc">
+    <img src="https://img.youtube.com/vi/81dM1uTYVDc/maxresdefault.jpg" alt="Watch the demo" width="480" />
+  </a>
+  
+  *▶️ Click to watch the full hardware demo — live FPGA convolution with side-by-side speedup comparison*
+  
+</div>
+
+---
 ## ⚡ The Problem: Software Convolution is Painfully Slow
 
 Image convolution is the backbone of virtually every computer vision pipeline — blurring, sharpening, edge detection, and feature extraction all boil down to the same operation: sliding a small kernel over every pixel and computing a weighted sum of the neighborhood.
